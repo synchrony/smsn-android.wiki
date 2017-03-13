@@ -5,4 +5,4 @@ SmSn-Android also contains a graphical [Flashcards](https://github.com/joshsh/fl
 
 To download SmSn Android 1.1-SNAPSHOT, click or scan:
 
-[![smsn-android-1.1-SNAPSHOT.adk](https://github.com/synchrony/smsn-android/wiki/graphics/smsn-android-1.1-SNAPSHOT-qrcode.png)](http://fortytwo.net/projects/smsn-android/releases/smsn-android-1.1-SNAPSHOT.apk)
+[![smsn-android-1.1-SNAPSHOT.adk](https://github.com/synchrony/smsn-android/wiki/graphics/extendo-android-1.1-SNAPSHOT-qrcode.png)](http://fortytwo.net/projects/smsn-android/releases/extendo-android-1.1-SNAPSHOT.apk)
